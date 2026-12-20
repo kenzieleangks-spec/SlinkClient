@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "SlinkClient",
+  "version": "${version}",
+  "name": "SlinkClient",
+  "description": "SlinkClient - Vye78 - The Clieny Visual Edit By DeepSeek Ai - Visual Editing",
+  "authors": ["Vye78", "DrShark", "DeepSeek"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.slink.client.SlinkClientMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}
