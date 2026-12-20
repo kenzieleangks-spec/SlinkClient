@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "SlinkClient",
+  "id": "slinkclient",
   "version": "${version}",
   "name": "SlinkClient",
   "description": "SlinkClient - Vye78 - The Clieny Visual Edit By DeepSeek Ai - Visual Editing",
