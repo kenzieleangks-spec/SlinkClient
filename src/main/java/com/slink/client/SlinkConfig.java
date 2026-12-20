@@ -11,7 +11,14 @@ public class SlinkConfig {
 
     // Custom Sky
     public static boolean customSky = true;
-    public static int skyColor = 0xFF00BFFF; // default biru langit
+    public static int skyColor = 0xFF00BFFF;
+
+    // Fitur tambahan baru
+    public static boolean autoSprint = true;
+    public static boolean healthBar = true;
+    public static boolean selfNametagF3 = true;
+    public static boolean deathInfo = true;
+    public static boolean autoGG = false; // default off biar nggak spam
 
     public static int crosshairColor = 0xFF00E5FF;
     public static int outlineColor = 0xFF00BFFF;
